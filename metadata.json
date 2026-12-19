@@ -1,0 +1,6 @@
+{
+  "name": "DHANNO AI (धन्नो AI)",
+  "description": "हिंदी-प्रथम व्यक्तिगत AI सहायक — Gemini संवाद, वॉयस (STT/TTS), होलोग्राफिक अवतार, फोटो/वीडियो स्टूडियो, पेपर ट्रेडिंग, कोडिंग स्टूडियो, फोन असिस्टेंट प्रीव्यू और 190-मॉड्यूल मास्टर योजना।",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

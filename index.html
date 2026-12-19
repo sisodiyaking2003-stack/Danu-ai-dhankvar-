@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="hi" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>DHANNO AI (धन्नो AI) — हिंदी-प्रथम व्यक्तिगत AI सहायक</title>
+    <meta
+      name="description"
+      content="हिंदी-प्रथम व्यक्तिगत AI सहायक — Gemini संवाद, वॉयस (STT/TTS), होलोग्राफिक अवतार, फोटो/वीडियो स्टूडियो, पेपर ट्रेडिंग, कोडिंग स्टूडियो, फोन असिस्टेंट प्रीव्यू और 190-मॉड्यूल मास्टर योजना।"
+    />
+    <meta property="og:title" content="DHANNO AI (धन्नो AI) — हिंदी-प्रथम व्यक्तिगत AI सहायक" />
+    <meta
+      property="og:description"
+      content="हिंदी-प्रथम व्यक्तिगत AI सहायक — Gemini संवाद, वॉयस (STT/TTS), होलोग्राफिक अवतार, फोटो/वीडियो स्टूडियो, पेपर ट्रेडिंग, कोडिंग स्टूडियो और फोन असिस्टेंट प्रीव्यू।"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('dhanno_theme_v1');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f6f7fb] text-[#141724] dark:bg-[#0b0e17] dark:text-[#eef0f8] antialiased selection:bg-[#6d5ce7]/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
